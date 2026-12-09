@@ -4,6 +4,7 @@ description: 'Why I keep twenty years of writing in files any machine can open, 
 date: 2025-05-20
 note: 'the long one, sorry'
 tags: [writing, tools, software]
+draft: false
 ---
 
 In 2009 I wrote a few hundred pages in a program that no longer exists. I did not think of it as a risk. The program was good, it had a name I liked, and it saved my work in a format that I assumed was just a detail.

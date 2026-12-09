@@ -1,10 +1,10 @@
 // src/config.ts — single entry point for site settings. Everything site-specific lives here; never hardcode in components.
 export const site = {
-  name: 'Hana Ito', // the site's name: header, titles, feed
-  description: 'Essays on slow software and the tools that outlast us.',
-  url: 'https://example.com',
-  locale: 'en', // BCP 47, e.g. 'en', 'ko'
-  author: 'Hana Ito', // Fictional demo author. Replace with your name
+  name: 'qfp', // the site's name: header, titles, feed
+  description: 'Essays on system, self, and society.',
+  url: 'https://qfp.fyi',
+  locale: 'en', // BCP 47, e.g. 'en's, 'ko'
+  author: 'Mahesa Leonardo', // Fictional demo author. Replace with your name
   defaultOgImage: '/og-default.png',
 } as const;
 
@@ -26,9 +26,9 @@ export const gloss = {
   // Footnotes ([^1]) as handwritten notes in the margin. false: an ordinary footnote list.
   marginNotes: true,
   // Home page opening line. ==text== highlights, ++text++ draws an underline.
-  intro: 'Essays on slow software and ==the tools that outlast us==.',
+  intro: 'Essays on ==system, self, and society==.',
   // One handwritten line under it. Empty string to leave it out.
-  introNote: 'writing here since 2019, about once a month',
+  introNote: 'writing about once a month',
   homePosts: 6,
 };
 

@@ -27,7 +27,7 @@ Gloss is for people who write essays and want them to read like a page someone h
 
 ## Quick start
 
-You need Node.js 22.12+ and pnpm 9 or newer (`npm i -g pnpm`). `package.json` pins the exact pnpm version, and pnpm 10+ switches to it on its own.
+You need Node.js 22.12+ and pnpm 9 or newer (`pnpm i -g pnpm`). `package.json` pins the exact pnpm version, and pnpm 10+ switches to it on its own.
 
 ```sh
 pnpm create astro@latest my-site -- --template ondelva/astro-theme-gloss
