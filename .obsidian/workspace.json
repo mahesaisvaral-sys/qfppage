@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/content.md",
+                "file": "src/content/posts/this is another post.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "content"
+              "title": "this is another post"
             }
           }
         ]
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "docs/content.md",
+                "file": "src/content/posts/this is another post.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -176,7 +176,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "docs/content.md"
+                "file": "src/content/posts/this is another post.md"
               },
               "icon": "lucide-info",
               "title": "File properties"
@@ -203,8 +203,10 @@
   },
   "active": "64e5474607a9f497",
   "lastOpenFiles": [
-    "src/content/posts/plain-text-is-a-promise.md",
     "src/content/posts/demo-post.md",
+    "src/content/posts/this is another post.md",
+    "src/content/posts/plain-text-is-a-promise.md",
+    "docs/content.md",
     "src/content/posts/plain-text-is-a-promise copy.md"
   ]
 }
