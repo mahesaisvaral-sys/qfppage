@@ -4,7 +4,7 @@ export const site = {
   description: 'Essays on system, self, and society.',
   url: 'https://qfp.fyi',
   locale: 'en', // BCP 47, e.g. 'en's, 'ko'
-  author: 'Mahesa Leonardo', // Fictional demo author. Replace with your name
+  author: 'qfp', // Fictional demo author. Replace with your name
   defaultOgImage: '/og-default.png',
 } as const;
 

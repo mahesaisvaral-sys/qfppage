@@ -1,9 +1,12 @@
 ---
-title: 'Plain text is a promise'
-description: 'Why I keep twenty years of writing in files any machine can open, and what I gave up to do it.'
+title: Plain text is a promise
+description: Why I keep twenty years of writing in files any machine can open, and what I gave up to do it.
 date: 2025-05-20
-note: 'the long one, sorry'
-tags: [writing, tools, software]
+note: the long one, sorry
+tags:
+  - writing
+  - tools
+  - software
 draft: false
 ---
 
