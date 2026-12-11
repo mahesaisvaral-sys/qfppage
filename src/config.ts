@@ -11,6 +11,7 @@ export const site = {
 export const nav = {
   header: [
     { label: 'Essays', href: '/posts' },
+    { label: 'Ramble', href: '/ramble' },
     { label: 'About', href: '/about' },
   ],
 } as const;
@@ -63,6 +64,14 @@ export const ui = {
     title: 'Essays',
     description: (count: number) => `All ${count} essays, newest first.`,
     count: (count: number) => `${n(count, 'essay', 'essays')}, newest first.`,
+  },
+  ramble: {
+    title: 'Ramble',
+    intro: 'half-formed ideas, thinking out loud', // handwritten, under the heading
+    description: (count: number) => `${n(count, 'ramble', 'rambles')}: rough notes and raw ideas.`,
+    count: (count: number) => `${n(count, 'ramble', 'rambles')}, newest first.`,
+    disclaimer: 'a ramble, not an essay: unpolished', // handwritten, under a ramble's title
+    more: 'More rambles', // read out for the earlier/later links
   },
   filedUnder: 'Filed under',
   moreEssays: 'More essays', // read out for the earlier/later links

@@ -35,6 +35,10 @@ Save it as `src/content/posts/commonplace-book.md` and it appears at `/posts/com
 
 Word count and reading time are counted from the text at build time. They are not fields.
 
+## Rambles
+
+Rougher writing goes in `src/content/rambles/`, with the same fields as a post. A file saved as `src/content/rambles/half-an-idea.md` appears at `/ramble/half-an-idea` and in the list at `/ramble`, with a handwritten "a ramble, not an essay" line under its title. Rambles stay off the home page and out of the RSS feed. The words on the ramble pages are under `ui.ramble` in `src/config.ts`.
+
 ## Margin notes
 
 Write footnotes the usual Markdown way: a marker in the text, the note anywhere below.

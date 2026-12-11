@@ -1,0 +1,26 @@
+---
+// The ramble archive: rougher, shorter writing than the essays, grouped by year like them.
+import Base from '../../layouts/Base.astro';
+import PostList from '../../components/gloss/PostList.astro';
+import { byYear, getPosts } from '../../lib/posts';
+import { ui } from '../../config';
+
+const posts = await getPosts('rambles');
+const years = byYear(posts);
+---
+
+<Base title={ui.ramble.title} description={ui.ramble.description(posts.length)}>
+  <div class="page max-w-content pt-14 sm:pt-20">
+    <h1 class="text-4xl font-bold">{ui.ramble.title}</h1>
+    <p class="hand mt-2 -rotate-1 text-2xl">{ui.ramble.intro}</p>
+    <p class="font-ui text-muted mt-2 text-sm">{ui.ramble.count(posts.length)}</p>
+    {years.map(([year, list]) => (
+      <section aria-labelledby={`y${year}`} class="mt-12">
+        <h2 id={`y${year}`} class="font-ui mb-3 text-sm font-semibold tabular-nums">
+          {year}
+        </h2>
+        <PostList posts={list} monthOnly />
+      </section>
+    ))}
+  </div>
+</Base>
